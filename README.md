@@ -1,0 +1,2 @@
+# certificate_generator_test
+设备操作培训合格证生成器
