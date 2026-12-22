@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>设备操作培训合格证生成器</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,6 +16,13 @@
         <div class="input-section">
             <label for="clinicName">诊所名称：</label>
             <input type="text" id="clinicName" placeholder="请输入诊所名称">
+            <div class="date-fields">
+                <label for="certYear">发证年月：</label>
+                <input type="number" id="certYear" min="2000" max="2099" aria-label="年">
+                <span>年</span>
+                <input type="number" id="certMonth" min="1" max="12" aria-label="月">
+                <span>月</span>
+            </div>
             <button id="generateBtn">生成合格证</button>
             <button id="downloadBtn" disabled>下载图片</button>
             <div class="position-adjust">
@@ -27,6 +37,6 @@
         </div>
     </div>
     
-    <script src="script.js"></script>
+    <script src="script.js?v=11"></script>
 </body>
 </html>
